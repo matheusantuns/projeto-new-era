@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewEra - Streetwear Revolution</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'newera-red': '#FF2E2E',
+              'newera-black': '#000000',
+              'newera-white': '#FFFFFF',
+              'newera-gray': '#1A1A1A',
+              'newera-light': '#0A0A0A'
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'glow': 'glow 2s ease-in-out infinite alternate',
+              'slide-in': 'slideIn 1s ease-out forwards',
+              'fade-up': 'fadeUp 1s ease-out forwards',
+              'loading': 'loading 2s ease-in-out infinite',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      * {
+        font-family: 'Inter', sans-serif;
+      }
+      
+      .gradient-text {
+        background: linear-gradient(135deg, #FF2E2E 0%, #FF6B6B 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .hero-gradient {
+        background: radial-gradient(ellipse at center, rgba(255, 46, 46, 0.2) 0%, rgba(0, 0, 0, 0) 70%);
+      }
+
+      .grid-pattern {
+        background-image: 
+          linear-gradient(rgba(255, 46, 46, 0.1) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 46, 46, 0.1) 1px, transparent 1px);
+        background-size: 50px 50px;
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+      }
+
+      @keyframes glow {
+        from { text-shadow: 0 0 20px #FF2E2E; }
+        to { text-shadow: 0 0 30px #FF2E2E, 0 0 40px #FF2E2E; }
+      }
+
+      @keyframes slideIn {
+        from { 
+          opacity: 0;
+          transform: translateX(-100px);
+        }
+        to { 
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes fadeUp {
+        from { 
+          opacity: 0;
+          transform: translateY(50px);
+        }
+        to { 
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes loading {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+
+      .hover-lift {
+        transition: transform 0.3s ease;
+      }
+
+      .hover-lift:hover {
+        transform: translateY(-10px);
+      }
+
+      .magnetic-effect {
+        transition: transform 0.3s ease;
+      }
+
+      .magnetic-effect:hover {
+        transform: scale(1.05);
+      }
+
+      .animation-delay-100 { animation-delay: 100ms; }
+      .animation-delay-200 { animation-delay: 200ms; }
+      .animation-delay-300 { animation-delay: 300ms; }
+      .animation-delay-400 { animation-delay: 400ms; }
+      .animation-delay-500 { animation-delay: 500ms; }
+    </style>
+  </head>
+  <body class="bg-newera-black text-newera-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+/* Animações minimalistas para bolhas */
+@keyframes float-minimal {
+  0%, 100% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0.6;
+  }
+  33% {
+    transform: translateY(-40px) translateX(10px) scale(1.05);
+    opacity: 0.8;
+  }
+  66% {
+    transform: translateY(-20px) translateX(-5px) scale(0.95);
+    opacity: 0.4;
+  }
+}
+
+@keyframes float-delicate {
+  0%, 100% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-25px) translateX(8px) scale(1.02);
+    opacity: 0.6;
+  }
+}
+
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.4;
+  }
+  25% {
+    transform: translateY(-15px) translateX(3px);
+    opacity: 0.6;
+  }
+  75% {
+    transform: translateY(-30px) translateX(-3px);
+    opacity: 0.2;
+  }
+}
+
+.animate-float-minimal {
+  animation: float-minimal 25s ease-in-out infinite;
+}
+
+.animate-float-delicate {
+  animation: float-delicate 30s ease-in-out infinite;
+}
+
+.animate-float-subtle {
+  animation: float-subtle 20s ease-in-out infinite;
+}
+
+/* Efeito de brilho sutil */
+@keyframes subtle-glow {
+  0%, 100% {
+    filter: brightness(1) blur(0.5px);
+  }
+  50% {
+    filter: brightness(1.2) blur(0.3px);
+  }
+}
+
+.animate-subtle-glow {
+  animation: subtle-glow 4s ease-in-out infinite;
+}
+
+/* Efeito de respiração */
+@keyframes gentle-breath {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.1);
+  }
+}
+
+.animate-gentle-breath {
+  animation: gentle-breath 6s ease-in-out infinite;
+}
